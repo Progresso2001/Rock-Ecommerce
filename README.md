@@ -294,14 +294,12 @@ pnpm run lint
 git commit -m "feat(catalog): adiciona filtro por preço"
 ```
 
+
 ### 5. Push e abrir Pull Request
 ```bash
 git push origin feature/nome-da-feature
 # Abrir PR no GitHub
 ```
-
----
-
 ## 🧪 Testes
 
 | Tipo | Ferramenta | Localização |
@@ -403,18 +401,6 @@ jobs:
 - `refactor`: Refatoração
 - `test`: Testes
 - `chore`: Manutenção
-
----
-
-## 📚 Documentação Adicional
-
-- [Arquitetura Detalhada](./docs/architecture/overview.md)
-- [Micro-frontends](./docs/architecture/micro-frontends.md)
-- [Guia de Desenvolvimento](./docs/development/setup.md)
-- [Convenções de Código](./docs/development/conventions.md)
-- [Estratégia de Testes](./docs/development/testing.md)
-- [CI/CD e Deploy](./docs/deployment/ci-cd.md)
-- [Monitoramento e Alertas](./docs/deployment/monitoring.md)
 
 ---
 
