@@ -214,17 +214,6 @@ docker-compose -f docker/development/docker-compose.yml up
 # Ou build e execução local sem Docker
 pnpm run dev
 ```
-
-#### 5. Acesse a aplicação
-- Container: http://localhost:3000
-- Catálogo: http://localhost:3001
-- Carrinho: http://localhost:3002
-- Checkout: http://localhost:3003
-- Minha Conta: http://localhost:3004
-- Storybook: http://localhost:6006
-
----
-
 ## 📦 Scripts Disponíveis
 
 | Comando | Descrição |
