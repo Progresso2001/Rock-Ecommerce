@@ -1,5 +1,5 @@
-#Rock E-commmerce
-# 🛒 E-commerce Platform - Frontend Architecture
+## Rock E-commerce
+# 🛒 E-commerce Platform - Frontend Architecture(Arquittura Frontend)
 
 ## 📋 Visão Geral
 
