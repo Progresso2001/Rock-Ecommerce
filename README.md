@@ -405,7 +405,7 @@ Este projeto está licenciado sob a licença MIT - veja o arquivo [LICENSE](LICE
 
 ---
 
-## 🙏 Agradecimentos
+## Documentação  oficiais usadas
 
 - [Next.js](https://nextjs.org/)
 - [Module Federation](https://webpack.js.org/concepts/module-federation/)
